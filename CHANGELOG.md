@@ -1,5 +1,6 @@
 # Recent changes
 
+- 2026-12-13 `6614938` — Synchronized lyrics now follow distant forward and backward seeks.
 - 2026-12-13 `24dbf6e` — High-contrast player uses a solid background behind controls.
 - 2026-12-13 `554e9b2` — Guest Library opens local documents independently of account data.
 - 2026-12-13 `5f1dab3` — Added a fixture-frequency measurement for output diagnosis.
@@ -15,4 +16,3 @@
 - 2026-12-10 `f85776a` — Source revision recorded.
 - 2026-12-10 `6e73f76` — Source revision recorded.
 - 2026-12-10 `a76a1c3` — Source revision recorded.
-- 2026-12-10 `081c416` — Source revision recorded.

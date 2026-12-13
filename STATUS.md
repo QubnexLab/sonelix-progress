@@ -1,12 +1,14 @@
 # Development status
 
-Report updated: 2026-12-13T05:41:44+00:00 | Source commit: `24dbf6e787c88614f0b192fe0a27e25b7b7d5d4d`
+Report updated: 2026-12-13T05:43:50+00:00 | Source commit: `66149386b179e9ef51d71d64f1faedbd6f3c107b`
 
-Modified tracked files (reviewed names): `.gitignore`, `locales/en-US/settings.ftl`, `mobile/app/lib/src/player/now_playing_screen.dart`, `src/main.rs`, `src/ui/mod.rs`, `src/ui/pages.rs`
+Modified tracked files (reviewed names): `.gitignore`, `locales/en-US/settings.ftl`, `src/main.rs`, `src/ui/mod.rs`, `src/ui/pages.rs`
 
-Other modified tracked paths (names withheld): 2
+Other modified tracked paths (names withheld): 0
 
 Active: investigate sustained local audio output and early completion.
+
+Last completed: synchronized lyric scrolling after a seek. Next: exercise populated lyrics on Android with an original timed fixture. Last installed and hash-verified APK: Studio Artwork at `30ad20e`.
 
 Pending: fixed-route 30-minute soak, synchronized lyrics runtime checks, DSP qualification, Explore, Library metadata, performance and iOS qualification.
 

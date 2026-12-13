@@ -17,3 +17,5 @@
 | Android release | PARTIAL |
 | iOS | BLOCKED |
 | Original theme layout parity | PARTIAL |
+
+Timed-line long seeks and taps: widget-tested in motion and reduced-motion modes; device verification pending.
