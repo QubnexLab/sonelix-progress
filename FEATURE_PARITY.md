@@ -1,0 +1,19 @@
+# Feature parity
+
+| Scope | Status |
+|---|---|
+| Guest local library without provider availability | PARTIAL |
+| Uninterrupted 30-minute local playback with host output | FAILED |
+| Studio Artwork 30-minute PCM qualification | NOT TESTED |
+| Anonymous Home | PARTIAL |
+| Anonymous Search | PARTIAL |
+| Album, artist, playlist navigation | PARTIAL |
+| Background audio and media notification | PARTIAL |
+| Queue play-next, append, move, remove, clear, jump | PARTIAL |
+| Now Playing and mini player | PARTIAL |
+| Plain and synchronized lyrics | PARTIAL |
+| Local file playback | PARTIAL |
+| Explore, charts, related songs and comments | MISSING |
+| Android release | PARTIAL |
+| iOS | BLOCKED |
+| Original theme layout parity | PARTIAL |

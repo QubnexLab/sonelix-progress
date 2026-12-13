@@ -1,0 +1,18 @@
+# Recent changes
+
+- 2026-12-13 `554e9b2` — Guest Library opens local documents independently of account data.
+- 2026-12-13 `5f1dab3` — Added a fixture-frequency measurement for output diagnosis.
+- 2026-12-13 `ff8b538` — Added pinned Windows render-loopback peak and RMS diagnostics.
+- 2026-12-12 `30ad20e` — Studio Artwork Android release qualified for the documented UI scope.
+- 2026-12-12 `9810fe4` — Source revision recorded.
+- 2026-12-12 `ae765cc` — Source revision recorded.
+- 2026-12-12 `a7adbaa` — Source revision recorded.
+- 2026-12-12 `c7f4fd0` — Source revision recorded.
+- 2026-12-10 `21c45e1` — Source revision recorded.
+- 2026-12-10 `1bd0d73` — Source revision recorded.
+- 2026-12-10 `81d0347` — Source revision recorded.
+- 2026-12-10 `f85776a` — Source revision recorded.
+- 2026-12-10 `6e73f76` — Source revision recorded.
+- 2026-12-10 `a76a1c3` — Source revision recorded.
+- 2026-12-10 `081c416` — Source revision recorded.
+- 2026-12-10 `37905aa` — Source revision recorded.
