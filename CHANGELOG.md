@@ -1,6 +1,6 @@
 # Recent changes
 
-- 2026-12-13 `24dbf6e` — Source revision recorded.
+- 2026-12-13 `24dbf6e` — High-contrast player uses a solid background behind controls.
 - 2026-12-13 `554e9b2` — Guest Library opens local documents independently of account data.
 - 2026-12-13 `5f1dab3` — Added a fixture-frequency measurement for output diagnosis.
 - 2026-12-13 `ff8b538` — Added pinned Windows render-loopback peak and RMS diagnostics.
