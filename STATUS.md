@@ -1,14 +1,14 @@
 # Development status
 
-Report updated: 2026-12-13T06:08:37+00:00 | Source commit: `66149386b179e9ef51d71d64f1faedbd6f3c107b`
+Report updated: 2026-12-13T06:14:49+00:00 | Source commit: `995214934ecf3d255e54b3417de60f5a98f6c97e`
 
 Modified tracked files (reviewed names): `.gitignore`, `locales/en-US/settings.ftl`, `src/main.rs`, `src/ui/mod.rs`, `src/ui/pages.rs`
 
-Other modified tracked paths (names withheld): 3
+Other modified tracked paths (names withheld): 0
 
 Active: investigate sustained local audio output and early completion.
 
-Last completed: synchronized lyric scrolling after a seek. Next: exercise populated lyrics on Android with an original timed fixture. Last installed and hash-verified APK: Studio Artwork at `30ad20e`.
+Last completed: two Android synchronized lyric fixture checks. Next: resolve emulator queue recovery before further device work. Last installed and hash-verified APK: Studio Artwork at `30ad20e`.
 
 Pending: fixed-route 30-minute soak, synchronized lyrics runtime checks, DSP qualification, Explore, Library metadata, performance and iOS qualification.
 

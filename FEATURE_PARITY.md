@@ -18,4 +18,4 @@
 | iOS | BLOCKED |
 | Original theme layout parity | PARTIAL |
 
-Timed-line long seeks and taps: widget-tested in motion and reduced-motion modes; device verification pending.
+Timed-line long seeks and taps: two original-fixture cases passed on the Android emulator in motion and reduced-motion modes. Live provider delivery unqualified.
