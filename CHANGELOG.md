@@ -1,6 +1,6 @@
 # Recent changes
 
-- 2026-12-13 `b6ef558` — Source revision recorded.
+- 2026-12-13 `b6ef558` — Signed Sonelix 1.0.1 Android release; verified same-key in-place emulator upgrade.
 - 2026-12-13 `2cf9961` — Source revision recorded.
 - 2026-12-13 `da92424` — Source revision recorded.
 - 2026-12-13 `3ed2f75` — Sonelix by QubnexLab: mobile identity, launcher assets, splash, media icon and fork attribution.

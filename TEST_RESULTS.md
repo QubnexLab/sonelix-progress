@@ -4,7 +4,7 @@ Sonelix source milestone: `3ed2f75`. See revision-specific checks below.
 
 Verified baseline: 53 Flutter tests and clean analysis at `554e9b2`; 3 Python audio diagnostics tests. Earlier desktop regression: 1,001 passed, 45 ignored.
 
-Last verified universal APK: Studio Artwork (`30ad20e`), SHA-256 `7e3b4eb83a5bbf88bf7043aee16f148eddf1ae97a588891581e281a5ded7cd2c`. ARM64, x86_64, universal APK and AAB verified for that release.
+Last verified universal APK: Sonelix (`b6ef558`), SHA-256 `987ffb7ff63eb11c139c56e130b0ecbd1e3ed17a0082afbc8f34126150095f9f`. APK and bundle signers matched Studio Artwork; split and universal engine ABIs checked. In-place update retained UID, first-install timestamp and byte-identical preferences and engine data file. Android app info and Home showed Sonelix; Home captured in light and dark system modes.
 
 Latest observed build-directory outputs (file time UTC; source commit not inferred):
 - analyze.txt: clean at 2026-12-13T06:22:02+00:00
