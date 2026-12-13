@@ -1,6 +1,6 @@
 # Recent changes
 
-- 2026-12-13 `3ed2f75` — Source revision recorded.
+- 2026-12-13 `3ed2f75` — Sonelix by QubnexLab: mobile identity, launcher assets, splash, media icon and fork attribution.
 - 2026-12-13 `9952149` — Both Android timed-line fixture cases passed; release reinstall required afterward.
 - 2026-12-13 `6614938` — Synchronized lyrics now follow distant forward and backward seeks.
 - 2026-12-13 `24dbf6e` — High-contrast player uses a solid background behind controls.
