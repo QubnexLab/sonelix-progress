@@ -9,7 +9,7 @@ Last verified universal APK: Studio Artwork (`30ad20e`), SHA-256 `7e3b4eb83a5bbf
 Latest observed build-directory outputs (file time UTC; source commit not inferred):
 - analyze.txt: clean at 2026-12-13T06:22:02+00:00
 - app-release.aab: present (45611909 bytes); presence alone does not verify signing at 2026-12-12T20:35:53+00:00
-- app-release.apk: present (48429757 bytes); presence alone does not verify signing at 2026-12-12T20:26:45+00:00
+- app-release.apk: present (48575224 bytes); presence alone does not verify signing at 2026-12-13T06:37:08+00:00
 - tests.txt: 52 passed at 2026-12-12T20:23:28+00:00
 - analyze: exit 0 at `3ed2f75` (2026-12-13T06:22:02+00:00; local worktree)
 - audio-tests: exit 0; 3 passed at `3ed2f75` (2026-12-13T06:21:48+00:00; local worktree)
