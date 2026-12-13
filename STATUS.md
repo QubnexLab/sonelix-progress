@@ -1,10 +1,10 @@
 # Development status
 
-Report updated: 2026-12-13T06:20:35+00:00 | Source commit: `995214934ecf3d255e54b3417de60f5a98f6c97e`
+Report updated: 2026-12-13T06:21:13+00:00 | Source commit: `995214934ecf3d255e54b3417de60f5a98f6c97e`
 
 Modified tracked files (reviewed names): `.gitignore`, `locales/en-US/settings.ftl`, `mobile/app/lib/src/app.dart`, `mobile/app/lib/src/audio/audio_handler.dart`, `src/main.rs`, `src/ui/mod.rs`, `src/ui/pages.rs`
 
-Other modified tracked paths (names withheld): 8
+Other modified tracked paths (names withheld): 32
 
 Active: investigate sustained local audio output and early completion.
 
