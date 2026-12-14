@@ -1,10 +1,10 @@
 # Development status
 
-Report updated: 2026-12-14T12:17:48+00:00 | Source commit: `4ee7bbaba1bcf2282d2fa69ef6178a6e5c0c4e78`
+Report updated: 2026-12-14T12:21:14+00:00 | Source commit: `4ee7bbaba1bcf2282d2fa69ef6178a6e5c0c4e78`
 
 Modified tracked files (reviewed names): `.gitignore`, `locales/en-US/settings.ftl`, `src/main.rs`, `src/ui/mod.rs`, `src/ui/pages.rs`
 
-Other modified tracked paths (names withheld): 0
+Other modified tracked paths (names withheld): 1
 
 Active: P1/P3 source polish and startup profiling; P0 runtime partially re-verified on installed replacement APK.
 
