@@ -1,8 +1,9 @@
 # Recent changes
 
-- 2026-12-14 `c293fd8` — Source revision recorded.
-- 2026-12-14 `9765431` — Source revision recorded.
-- 2026-12-14 `22fed00` — Retain media notification resources after release shrinking; artifact guard added, replacement build pending.
+- 2026-12-14 `1f76efd` — Source revision recorded.
+- 2026-12-14 `c293fd8` — Notification-resource validation now follows Android's shortened resource paths; replacement APK installed in place.
+- 2026-12-14 `9765431` — Documented the signed upgrade, cold-launch observations and media-notification crash evidence.
+- 2026-12-14 `22fed00` — Retain media notification resources after release shrinking; signed replacement installed in place.
 - 2026-12-14 `3716dba` — Explore retry fixed; all 57 Flutter tests passed with the fix in the local tree.
 - 2026-12-14 `a0ecc0e` — Playback transition logs include event position, source revision, rate and a monotonic clock for early-completion diagnosis.
 - 2026-12-14 `dc2f233` — Explore loads provider mood groups; Studio gains a compact Home header, Sonelix colors and launch bar contrast.
@@ -15,4 +16,3 @@
 - 2026-12-13 `6614938` — Synchronized lyrics now follow distant forward and backward seeks.
 - 2026-12-13 `24dbf6e` — High-contrast player uses a solid background behind controls.
 - 2026-12-13 `554e9b2` — Guest Library opens local documents independently of account data.
-- 2026-12-13 `5f1dab3` — Added a fixture-frequency measurement for output diagnosis.
