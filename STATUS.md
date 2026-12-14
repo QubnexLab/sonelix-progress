@@ -1,10 +1,10 @@
 # Development status
 
-Report updated: 2026-12-13T06:53:29+00:00 | Source commit: `b6ef558d4f14a18c158b01780089a144a6073880`
+Report updated: 2026-12-14T05:36:10+00:00 | Source commit: `b6ef558d4f14a18c158b01780089a144a6073880`
 
 Modified tracked files (reviewed names): `.gitignore`, `locales/en-US/settings.ftl`, `src/main.rs`, `src/ui/mod.rs`, `src/ui/pages.rs`
 
-Other modified tracked paths (names withheld): 0
+Other modified tracked paths (names withheld): 2
 
 Active: investigate sustained local audio output and early completion.
 
