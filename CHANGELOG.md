@@ -1,5 +1,6 @@
 # Recent changes
 
+- 2026-12-14 `dc2f233` — Source revision recorded.
 - 2026-12-14 `5e677f1` — P0 verified: four signed artifacts contain only their supported ARM64/x86_64 libraries.
 - 2026-12-13 `b6ef558` — Signed Sonelix 1.0.1 Android release; verified same-key in-place emulator upgrade.
 - 2026-12-13 `2cf9961` — Source revision recorded.
@@ -15,4 +16,3 @@
 - 2026-12-12 `9810fe4` — Source revision recorded.
 - 2026-12-12 `ae765cc` — Source revision recorded.
 - 2026-12-12 `a7adbaa` — Source revision recorded.
-- 2026-12-12 `c7f4fd0` — Source revision recorded.
