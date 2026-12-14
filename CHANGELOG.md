@@ -1,5 +1,6 @@
 # Recent changes
 
+- 2026-12-14 `4ee7bba` — Source revision recorded.
 - 2026-12-14 `7c21362` — Polish mini-player to Now Playing transition (reduced-motion aware); 58 Flutter tests and 7 Python tests passed.
 - 2026-12-14 `6f076f0` — Record partial P0 runtime verification evidence and startup timing instrumentation.
 - 2026-12-14 `ca40648` — Polish Sonelix home header branding and Explore spacing; full Flutter tests/analyze passed.
@@ -15,4 +16,3 @@
 - 2026-12-13 `b6ef558` — Signed Sonelix 1.0.1 Android release; verified same-key in-place emulator upgrade.
 - 2026-12-13 `2cf9961` — Source revision recorded.
 - 2026-12-13 `da92424` — Source revision recorded.
-- 2026-12-13 `3ed2f75` — Sonelix by QubnexLab: mobile identity, launcher assets, splash, media icon and fork attribution.
