@@ -1,7 +1,7 @@
 # Recent changes
 
-- 2026-12-14 `22fed00` — Source revision recorded.
-- 2026-12-14 `3716dba` — Source revision recorded.
+- 2026-12-14 `22fed00` — Retain media notification resources after release shrinking; artifact guard added, replacement build pending.
+- 2026-12-14 `3716dba` — Explore retry fixed; all 57 Flutter tests passed with the fix in the local tree.
 - 2026-12-14 `a0ecc0e` — Playback transition logs include event position, source revision, rate and a monotonic clock for early-completion diagnosis.
 - 2026-12-14 `dc2f233` — Explore loads provider mood groups; Studio gains a compact Home header, Sonelix colors and launch bar contrast.
 - 2026-12-14 `5e677f1` — P0 verified: four signed artifacts contain only their supported ARM64/x86_64 libraries.

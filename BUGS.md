@@ -1,6 +1,7 @@
 # Known issues
 
 - OPEN: intermittent host output loss while Android reports playback. Cause unresolved.
+- OPEN at installed `5e677f1`: playback crashes when posting media notification; release shrinker removed ic_notification. Keep rule and artifact regression guard at `22fed00`; runtime repair unverified.
 - FIXED IN SOURCE at `dc2f233`: Explore previously tried to cast the engine response envelope itself to a list.
 - FIXED at `5e677f1`: 1.0.1 advertised incomplete ARMv7 support. All four replacement artifacts passed full native-inventory checks.
 - Sonelix: iOS launch and upgrade remain unverified on macOS; public name clearance incomplete.
