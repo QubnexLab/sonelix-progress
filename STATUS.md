@@ -1,8 +1,8 @@
 # Development status
 
-Report updated: 2026-12-14T09:47:12+00:00 | Source commit: `c293fd8aa9cf69336087361f94dbda6cfc8288da`
+Report updated: 2026-12-14T10:15:05+00:00 | Source commit: `c293fd8aa9cf69336087361f94dbda6cfc8288da`
 
-Modified tracked files (reviewed names): `.gitignore`, `locales/en-US/settings.ftl`, `src/main.rs`, `src/ui/mod.rs`, `src/ui/pages.rs`
+Modified tracked files (reviewed names): `.gitignore`, `locales/en-US/settings.ftl`, `mobile/docs/verification.md`, `src/main.rs`, `src/ui/mod.rs`, `src/ui/pages.rs`
 
 Other modified tracked paths (names withheld): 0
 
