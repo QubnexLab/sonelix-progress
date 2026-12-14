@@ -1,6 +1,6 @@
 # Development status
 
-Report updated: 2026-12-14T05:37:51+00:00 | Source commit: `5e677f17b9ccd3341fdf53b5c356695df9ca2a74`
+Report updated: 2026-12-14T05:38:03+00:00 | Source commit: `5e677f17b9ccd3341fdf53b5c356695df9ca2a74`
 
 Modified tracked files (reviewed names): `.gitignore`, `locales/en-US/settings.ftl`, `src/main.rs`, `src/ui/mod.rs`, `src/ui/pages.rs`
 
@@ -8,7 +8,7 @@ Other modified tracked paths (names withheld): 0
 
 Active: investigate sustained local audio output and early completion.
 
-Last completed: Sonelix Android and iOS branding in source; prior Android lyric fixture passed. Next: qualify background playback and media controls on Sonelix. Last installed and hash-verified APK: Sonelix 1.0.1 at `b6ef558`.
+Last completed: Sonelix Android and iOS branding in source; prior Android lyric fixture passed. Active 1.1 gate: verify a clean signed build after Android integration tests. Next: Studio refinements and media controls. Last installed and hash-verified APK: Sonelix 1.0.1 at `b6ef558`.
 
 Pending: fixed-route 30-minute soak, synchronized lyrics runtime checks, DSP qualification, Explore, Library metadata, performance and iOS qualification.
 

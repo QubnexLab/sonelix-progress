@@ -21,3 +21,5 @@
 Timed-line long seeks and taps: two original-fixture cases passed on the Android emulator in motion and reduced-motion modes. Live provider delivery unqualified.
 
 Sonelix: Android display name and Home checked on-device; signed upgrade passed. iOS device appearance unverified.
+
+1.1 release packaging: 64-bit-only filtering and inventory validation in source; do not distribute until verified.
