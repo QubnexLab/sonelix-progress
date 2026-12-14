@@ -1,6 +1,8 @@
 # Recent changes
 
-- 2026-12-14 `074dda8` — Source revision recorded.
+- 2026-12-14 `6f076f0` — Record partial P0 runtime verification evidence and startup timing instrumentation.
+- 2026-12-14 `ca40648` — Polish Sonelix home header branding and Explore spacing; full Flutter tests/analyze passed.
+- 2026-12-14 `074dda8` — Fix light-mode system bar icon contrast; targeted analyze/test passed.
 - 2026-12-14 `1f76efd` — Source revision recorded.
 - 2026-12-14 `c293fd8` — Notification-resource validation now follows Android's shortened resource paths; replacement APK installed in place.
 - 2026-12-14 `9765431` — Documented the signed upgrade, cold-launch observations and media-notification crash evidence.
@@ -14,5 +16,3 @@
 - 2026-12-13 `da92424` — Source revision recorded.
 - 2026-12-13 `3ed2f75` — Sonelix by QubnexLab: mobile identity, launcher assets, splash, media icon and fork attribution.
 - 2026-12-13 `9952149` — Both Android timed-line fixture cases passed; release reinstall required afterward.
-- 2026-12-13 `6614938` — Synchronized lyrics now follow distant forward and backward seeks.
-- 2026-12-13 `24dbf6e` — High-contrast player uses a solid background behind controls.
