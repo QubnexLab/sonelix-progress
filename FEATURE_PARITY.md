@@ -22,4 +22,4 @@ Timed-line long seeks and taps: two original-fixture cases passed on the Android
 
 Sonelix: Android display name and Home checked on-device; signed upgrade passed. iOS device appearance unverified.
 
-1.1 release packaging: 64-bit-only filtering and inventory validation in source; do not distribute until verified.
+1.1 release packaging: verified ARM64 and x86_64 inventories, split/universal APK signatures and signed AAB. Runtime qualification remains separate.

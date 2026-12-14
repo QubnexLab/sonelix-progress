@@ -8,7 +8,7 @@ Other modified tracked paths (names withheld): 0
 
 Active: investigate sustained local audio output and early completion.
 
-Last completed: Sonelix Android and iOS branding in source; prior Android lyric fixture passed. Active 1.1 gate: verify a clean signed build after Android integration tests. Next: Studio refinements and media controls. Last installed and hash-verified APK: Sonelix 1.0.1 at `b6ef558`.
+Last completed: Sonelix Android and iOS branding in source; prior Android lyric fixture passed. P0 packaging verified at `5e677f1` after Android integration tests and a clean build. Next: Studio refinements and media controls. Last installed and hash-verified APK: Sonelix 1.0.1 at `b6ef558`.
 
 Pending: fixed-route 30-minute soak, synchronized lyrics runtime checks, DSP qualification, Explore, Library metadata, performance and iOS qualification.
 

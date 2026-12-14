@@ -1,6 +1,6 @@
 # Recent changes
 
-- 2026-12-14 `5e677f1` — Restrict unsplit Android packaging to ARM64/x86_64; check all packaged JNI directories.
+- 2026-12-14 `5e677f1` — P0 verified: four signed artifacts contain only their supported ARM64/x86_64 libraries.
 - 2026-12-13 `b6ef558` — Signed Sonelix 1.0.1 Android release; verified same-key in-place emulator upgrade.
 - 2026-12-13 `2cf9961` — Source revision recorded.
 - 2026-12-13 `da92424` — Source revision recorded.
