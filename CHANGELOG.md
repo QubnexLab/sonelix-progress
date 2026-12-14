@@ -1,5 +1,6 @@
 # Recent changes
 
+- 2026-12-14 `7c21362` — Source revision recorded.
 - 2026-12-14 `6f076f0` — Record partial P0 runtime verification evidence and startup timing instrumentation.
 - 2026-12-14 `ca40648` — Polish Sonelix home header branding and Explore spacing; full Flutter tests/analyze passed.
 - 2026-12-14 `074dda8` — Fix light-mode system bar icon contrast; targeted analyze/test passed.
@@ -15,4 +16,3 @@
 - 2026-12-13 `2cf9961` — Source revision recorded.
 - 2026-12-13 `da92424` — Source revision recorded.
 - 2026-12-13 `3ed2f75` — Sonelix by QubnexLab: mobile identity, launcher assets, splash, media icon and fork attribution.
-- 2026-12-13 `9952149` — Both Android timed-line fixture cases passed; release reinstall required afterward.
