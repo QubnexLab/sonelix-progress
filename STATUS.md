@@ -1,8 +1,8 @@
 # Development status
 
-Report updated: 2026-12-14T17:35:49+00:00 | Source commit: `598884b033c43f6261b9eda2aeb7629d76d6a2d6`
+Report updated: 2026-12-14T17:36:29+00:00 | Source commit: `598884b033c43f6261b9eda2aeb7629d76d6a2d6`
 
-Modified tracked files (reviewed names): `.gitignore`, `locales/en-US/settings.ftl`, `src/main.rs`, `src/ui/mod.rs`, `src/ui/pages.rs`
+Modified tracked files (reviewed names): `.gitignore`, `locales/en-US/settings.ftl`, `mobile/app/lib/src/audio/audio_handler.dart`, `src/main.rs`, `src/ui/mod.rs`, `src/ui/pages.rs`
 
 Other modified tracked paths (names withheld): 1
 
