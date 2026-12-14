@@ -1,5 +1,6 @@
 # Recent changes
 
+- 2026-12-14 `22fed00` — Source revision recorded.
 - 2026-12-14 `3716dba` — Source revision recorded.
 - 2026-12-14 `a0ecc0e` — Playback transition logs include event position, source revision, rate and a monotonic clock for early-completion diagnosis.
 - 2026-12-14 `dc2f233` — Explore loads provider mood groups; Studio gains a compact Home header, Sonelix colors and launch bar contrast.
@@ -15,4 +16,3 @@
 - 2026-12-13 `5f1dab3` — Added a fixture-frequency measurement for output diagnosis.
 - 2026-12-13 `ff8b538` — Added pinned Windows render-loopback peak and RMS diagnostics.
 - 2026-12-12 `30ad20e` — Studio Artwork Android release qualified for the documented UI scope.
-- 2026-12-12 `9810fe4` — Source revision recorded.
