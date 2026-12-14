@@ -1,5 +1,6 @@
 # Recent changes
 
+- 2026-12-14 `9765431` — Source revision recorded.
 - 2026-12-14 `22fed00` — Retain media notification resources after release shrinking; artifact guard added, replacement build pending.
 - 2026-12-14 `3716dba` — Explore retry fixed; all 57 Flutter tests passed with the fix in the local tree.
 - 2026-12-14 `a0ecc0e` — Playback transition logs include event position, source revision, rate and a monotonic clock for early-completion diagnosis.
@@ -15,4 +16,3 @@
 - 2026-12-13 `554e9b2` — Guest Library opens local documents independently of account data.
 - 2026-12-13 `5f1dab3` — Added a fixture-frequency measurement for output diagnosis.
 - 2026-12-13 `ff8b538` — Added pinned Windows render-loopback peak and RMS diagnostics.
-- 2026-12-12 `30ad20e` — Studio Artwork Android release qualified for the documented UI scope.
