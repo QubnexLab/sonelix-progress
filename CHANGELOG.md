@@ -1,5 +1,6 @@
 # Recent changes
 
+- 2026-12-14 `074dda8` — Source revision recorded.
 - 2026-12-14 `1f76efd` — Source revision recorded.
 - 2026-12-14 `c293fd8` — Notification-resource validation now follows Android's shortened resource paths; replacement APK installed in place.
 - 2026-12-14 `9765431` — Documented the signed upgrade, cold-launch observations and media-notification crash evidence.
@@ -15,4 +16,3 @@
 - 2026-12-13 `9952149` — Both Android timed-line fixture cases passed; release reinstall required afterward.
 - 2026-12-13 `6614938` — Synchronized lyrics now follow distant forward and backward seeks.
 - 2026-12-13 `24dbf6e` — High-contrast player uses a solid background behind controls.
-- 2026-12-13 `554e9b2` — Guest Library opens local documents independently of account data.
