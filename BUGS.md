@@ -1,6 +1,7 @@
 # Known issues
 
 - OPEN: intermittent host output loss while Android reports playback. Cause unresolved.
+- FIXED IN SOURCE at `dc2f233`: Explore previously tried to cast the engine response envelope itself to a list.
 - FIXED at `5e677f1`: 1.0.1 advertised incomplete ARMv7 support. All four replacement artifacts passed full native-inventory checks.
 - Sonelix: iOS launch and upgrade remain unverified on macOS; public name clearance incomplete.
 - OPEN: historical queue recovery awaiting confirmation. Sonelix upgraded in place; this did not recover the prior queue.

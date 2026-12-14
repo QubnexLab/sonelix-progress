@@ -8,7 +8,7 @@ Other modified tracked paths (names withheld): 0
 
 Active: investigate sustained local audio output and early completion.
 
-Last completed: Sonelix Android and iOS branding in source; prior Android lyric fixture passed. P0 packaging verified at `5e677f1` after Android integration tests and a clean build. Next: Studio refinements and media controls. Last installed and hash-verified APK: Sonelix 1.0.1 at `b6ef558`.
+Last completed: P0 in-place upgrade; Explore and Studio changes in source. P0 packaging verified at `5e677f1` after Android integration tests and a clean build. Next: Studio refinements and media controls. Installed APK commit: `5e677f1`. Source HEAD is shown above; tested commits appear beside each check in TEST_RESULTS.md.
 
 Pending: fixed-route 30-minute soak, synchronized lyrics runtime checks, DSP qualification, Explore, Library metadata, performance and iOS qualification.
 

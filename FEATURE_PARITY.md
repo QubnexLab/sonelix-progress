@@ -23,3 +23,5 @@ Timed-line long seeks and taps: two original-fixture cases passed on the Android
 Sonelix: Android display name and Home checked on-device; signed upgrade passed. iOS device appearance unverified.
 
 1.1 release packaging: verified ARM64 and x86_64 inventories, split/universal APK signatures and signed AAB. Runtime qualification remains separate.
+
+Explore moods/genres: implemented in source using provider groups and existing detail routes; not in the installed P0 APK. No DSP or audible-playback qualification inferred.
