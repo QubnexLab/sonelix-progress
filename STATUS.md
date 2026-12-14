@@ -1,10 +1,10 @@
 # Development status
 
-Report updated: 2026-12-14T15:00:52+00:00 | Source commit: `8aa255773fb3ebc04219a563d05bdaadc1d7032b`
+Report updated: 2026-12-14T15:02:41+00:00 | Source commit: `fa1acd582b0b3f9c81ea8f57e19cc33d13b61cfb`
 
-Modified tracked files (reviewed names): `.gitignore`, `locales/en-US/settings.ftl`, `mobile/app/lib/src/player/now_playing_screen.dart`, `src/main.rs`, `src/ui/mod.rs`, `src/ui/pages.rs`
+Modified tracked files (reviewed names): `.gitignore`, `locales/en-US/settings.ftl`, `src/main.rs`, `src/ui/mod.rs`, `src/ui/pages.rs`
 
-Other modified tracked paths (names withheld): 1
+Other modified tracked paths (names withheld): 0
 
 Active: P1/P3 source polish and startup profiling; P0 runtime partially re-verified on installed replacement APK.
 
