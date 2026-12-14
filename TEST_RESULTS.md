@@ -13,4 +13,4 @@ Latest observed build-directory outputs (file time UTC; source commit not inferr
 - tests.txt: 52 passed at 2026-12-12T20:23:28+00:00
 - analyze: exit 0 at `a0ecc0e` (2026-12-14T08:11:27+00:00; local worktree)
 - audio-tests: exit 0; 6 passed at `a0ecc0e` (2026-12-14T08:06:35+00:00; local worktree)
-- flutter-test: exit 1 at `a0ecc0e` (2026-12-14T08:12:25+00:00; local worktree)
+- flutter-test: exit 0; 57 passed at `a0ecc0e` (2026-12-14T08:20:30+00:00; local worktree)
