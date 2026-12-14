@@ -1,5 +1,6 @@
 # Recent changes
 
+- 2026-12-14 `6855857` — Source revision recorded.
 - 2026-12-14 `598884b` — Source revision recorded.
 - 2026-12-14 `373a42d` — Source revision recorded.
 - 2026-12-14 `fa1acd5` — Source revision recorded.
@@ -15,4 +16,3 @@
 - 2026-12-14 `c293fd8` — Notification-resource validation now follows Android's shortened resource paths; replacement APK installed in place.
 - 2026-12-14 `9765431` — Documented the signed upgrade, cold-launch observations and media-notification crash evidence.
 - 2026-12-14 `22fed00` — Retain media notification resources after release shrinking; signed replacement installed in place.
-- 2026-12-14 `3716dba` — Explore retry fixed; all 57 Flutter tests passed with the fix in the local tree.
