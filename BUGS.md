@@ -6,7 +6,7 @@
 - Sonelix: iOS launch and upgrade remain unverified on macOS; public name clearance incomplete.
 - OPEN: historical queue recovery awaiting confirmation. Sonelix upgraded in place; this did not recover the prior queue.
 - FIXED IN SOURCE at `6614938`: after long seeks, the active lyric row could be unmounted; scrolling by its widget context did nothing. Now scrolls by line index.
-- OPEN: premature completion at 17:26; source file decodes for 32 minutes.
+- OPEN: premature completion at 17:26; source file decodes for 32 minutes. Expanded event-position telemetry at `a0ecc0e` awaits a reproduction.
 - BLOCKED at last preflight: required Realtek route unavailable; queue preserved.
 - FIXED IN SOURCE at `554e9b2`: guest catalog waited for account data.
 

@@ -1,5 +1,6 @@
 # Recent changes
 
+- 2026-12-14 `a0ecc0e` — Playback transition logs include event position, source revision, rate and a monotonic clock for early-completion diagnosis.
 - 2026-12-14 `dc2f233` — Explore loads provider mood groups; Studio gains a compact Home header, Sonelix colors and launch bar contrast.
 - 2026-12-14 `5e677f1` — P0 verified: four signed artifacts contain only their supported ARM64/x86_64 libraries.
 - 2026-12-13 `b6ef558` — Signed Sonelix 1.0.1 Android release; verified same-key in-place emulator upgrade.
@@ -15,4 +16,3 @@
 - 2026-12-12 `30ad20e` — Studio Artwork Android release qualified for the documented UI scope.
 - 2026-12-12 `9810fe4` — Source revision recorded.
 - 2026-12-12 `ae765cc` — Source revision recorded.
-- 2026-12-12 `a7adbaa` — Source revision recorded.
