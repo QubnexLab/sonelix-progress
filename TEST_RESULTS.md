@@ -11,6 +11,6 @@ Latest observed build-directory outputs (file time UTC; source commit not inferr
 - app-release.aab: present (45775908 bytes); presence alone does not verify signing at 2026-12-13T06:48:48+00:00
 - app-release.apk: present (48575224 bytes); presence alone does not verify signing at 2026-12-13T06:37:08+00:00
 - tests.txt: 52 passed at 2026-12-12T20:23:28+00:00
-- analyze: exit 0 at `5e677f1` (2026-12-14T06:37:09+00:00; local worktree)
+- analyze: exit 0 at `a0ecc0e` (2026-12-14T08:11:27+00:00; local worktree)
 - audio-tests: exit 0; 6 passed at `a0ecc0e` (2026-12-14T08:06:35+00:00; local worktree)
 - flutter-test: exit 0; 56 passed at `3ed2f75` (2026-12-13T06:23:07+00:00; local worktree)
