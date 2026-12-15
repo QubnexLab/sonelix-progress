@@ -1,8 +1,8 @@
 # Development status
 
-Report updated: 2026-12-15T07:09:36+00:00 | Source commit: `95c253bef440e3a27d861c31c7e42617eeef60da`
+Report updated: 2026-12-15T07:10:15+00:00 | Source commit: `741fab4cab735d75e34236763a33dfbea1d59168`
 
-Modified tracked files (reviewed names): `locales/en-US/settings.ftl`, `mobile/app/lib/src/update/update_constants.dart`, `mobile/app/lib/src/update/update_controller.dart`, `mobile/app/lib/src/update/update_settings_section.dart`, `mobile/app/pubspec.yaml`, `mobile/app/test/update_controller_test.dart`, `mobile/tool/device-update-test.ps1`, `src/main.rs`, `src/ui/mod.rs`, `src/ui/pages.rs`
+Modified tracked files (reviewed names): `locales/en-US/settings.ftl`, `src/main.rs`, `src/ui/mod.rs`, `src/ui/pages.rs`
 
 Other modified tracked paths (names withheld): 0
 
