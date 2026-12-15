@@ -1,15 +1,19 @@
 # Development status
 
-Report updated: 2026-12-15T07:06:35+00:00 | Source commit: `95c253bef440e3a27d861c31c7e42617eeef60da`
+Report updated: 2026-12-15T07:07:19+00:00 | Source commit: `95c253bef440e3a27d861c31c7e42617eeef60da`
 
 Modified tracked files (reviewed names): `locales/en-US/settings.ftl`, `src/main.rs`, `src/ui/mod.rs`, `src/ui/pages.rs`
 
 Other modified tracked paths (names withheld): 0
 
-Active: P1/P3 source polish and startup profiling; P0 runtime partially re-verified on installed replacement APK.
+Active: Sonelix 1.1.5+9 signed release is built, tested and uploaded to the private progress repository. Updater implementation is complete in source; end-to-end in-place device update is still unverified.
 
-Last completed: P0 in-place upgrade; Explore and Studio changes in source. P0 packaging verified at `5e677f1`; replacement notification fix installed (`22fed00`/`c293fd8`). Runtime pass: no notification crash, background/foreground/pause/play/next/prev/single-session confirmed; lock-screen and full seek matrix still pending. Next: P1/P2 UI refinements and startup profiling. Installed APK product commit: `22fed00`; checker update: `c293fd8`. 1.1.2+6 (43b600c2..., code 6, same signer/firstInstallTime) installed in place (splash hang fixed earlier by b773a56+8aa2557). Cold launch verified: Home rendered, engine_init_total_ms=1070. 1.1.3 work in progress (`598884b`): listening history wired to actual playback start (record on play), Recently Played shelf on Home, local stats store (play counts by day/track) + JSON export/import/clear primitives added; History/Favorites screens, duration tracking, and backup/restore UI still pending. Flutter 62 passed, analyze clean; Python 10 passed. Feature matrix added. Emulator 20-min stability passed earlier (42 samples, no ANR/offline). No public publish; no Windows audio route change. Source HEAD is shown above; tested commits appear beside each check in TEST_RESULTS.md.
+Latest signed release: Sonelix 1.1.5+9 (SHA-256 73de62532adca0a380d2927e2c693c0e795493a15b5c21e969e7d389d0064fcc, code 9, package dev.ytmrs.ytm_mobile, arm64-v8a + x86_64) uploaded to private release v1.1.5 with SHA256SUMS.txt. Remote download re-verified at the same hash. Signer SHA-256 be1a65b50a4a092a1dab0954c32d43d338414d3da5db29b7d70d82cb84f25a57 matches the installed 1.1.4+8 identity. GitHub reports v1.1.5 as latest non-prerelease.
 
-Pending: fixed-route 30-minute soak, synchronized lyrics runtime checks, DSP qualification, Explore, Library metadata, performance and iOS qualification.
+Installed baseline: Sonelix 1.1.4+8 (SHA-256 525544d..., code 8, same signer, package dev.ytmrs.ytm_mobile) remains installed on emulator-5554; the emulator is stopped to conserve host RAM. No USB device is connected, so the 1.1.5 to 1.1.6 in-place updater test has not run.
 
-Pending verified completion: Guest local library without provider availability, Uninterrupted 30-minute local playback with host output, Studio Artwork 30-minute PCM qualification, Anonymous Home, Anonymous Search, Album, artist, playlist navigation, Background audio and media notification, Queue play-next, append, move, remove, clear, jump, Now Playing and mini player, Plain and synchronized lyrics, Local file playback, Explore, charts, related songs and comments, Android release, iOS, Original theme layout parity.
+Source milestones: `531030d` updater (startup check at most once/24h, manual check, stable/pre-release channels, Wi-Fi-only gate, streamed download with cancel/retry, mandatory SHA-256 + package ID + newer version code + signer verification, FileProvider installer hand-off, secure optional token). `da6f118` private CI hardening: all inherited workflows manual-only, debug-signed APKs never published, signer guard, separate iOS checksum manifest. Flutter 80 / Python 10 passed and analyze is clean on `da6f118`.
+
+Pending: 1.1.6+10 test release, physical-device in-place update (required before claiming updater verification), 30-minute interactive stability test, playlist persistence/replay deep test, Insights charts, full settings backup/restore UI, drag reorder playlists, DSP qualification, iOS macOS/signing/TestFlight handoff. No public publish.
+
+Pending verified completion: Guest local library without provider availability, Uninterrupted 30-minute local playback with host output, Studio Artwork 30-minute PCM qualification, Anonymous Home, Anonymous Search, Album, artist, playlist navigation, Background audio and media notification, Queue play-next, append, move, remove, clear, jump, Now Playing and mini player, Plain and synchronized lyrics, Local file playback, Explore, charts, related songs and comments, Android release, Built-in updater (Android), Built-in updater (iOS), iOS, Original theme layout parity.

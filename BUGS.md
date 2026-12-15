@@ -3,7 +3,7 @@
 - OPEN: intermittent host output loss while Android reports playback. Cause unresolved.
 - PARTIALLY VERIFIED on replacement install (`22fed00`/`c293fd8`, 1.1.0+3 a0bfe97c...): local fixture played; no `Invalid notification` crash and no app fatal exception in logcat; background/foreground restore, notification screenshot, pause/play/next/previous dispatch, single session/service confirmed. Prior run verified in-app seek to 960000ms. Lock-screen controls unverified (keyguard disabled); this run's UI seek tap inconclusive due emulator UI instability.
 - FIXED IN SOURCE at `dc2f233`: Explore previously tried to cast the engine response envelope itself to a list.
-- FIXED at `5e677f1`: 1.0.1 advertised incomplete ARMv7 support. All four replacement artifacts passed full native-inventory checks.
+- FIXED: release packaging now excludes unsupported ABIs and verifies native inventories/resources before acceptance.
 - Sonelix: iOS launch and upgrade remain unverified on macOS; public name clearance incomplete.
 - OPEN: historical queue recovery awaiting confirmation. Sonelix upgraded in place; this did not recover the prior queue.
 - FIXED IN SOURCE at `6614938`: after long seeks, the active lyric row could be unmounted; scrolling by its widget context did nothing. Now scrolls by line index.
@@ -13,4 +13,5 @@
 
 Current matrix exceptions:
 - FAILED: Uninterrupted 30-minute local playback with host output
+- BLOCKED: Built-in updater (iOS)
 - BLOCKED: iOS

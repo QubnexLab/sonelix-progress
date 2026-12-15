@@ -1,9 +1,9 @@
 # Recent changes
 
 - 2026-12-15 `95c253b` — Source revision recorded.
-- 2026-12-15 `da6f118` — Source revision recorded.
-- 2026-12-15 `92e58b8` — Source revision recorded.
-- 2026-12-15 `531030d` — Source revision recorded.
+- 2026-12-15 `da6f118` — CI hardening: inherited workflows manual-only, debug-signed builds never published, signer guard and separate iOS checksum manifest.
+- 2026-12-15 `92e58b8` — Private Sonelix source repo: manual-only Android and iOS CI workflows, no automatic or paid runs.
+- 2026-12-15 `531030d` — Sonelix 1.1.5: secure updater with startup/manual checks, channels, Wi-Fi gate, verified download and Android installer hand-off.
 - 2026-12-15 `150470c` — Source revision recorded.
 - 2026-12-14 `6855857` — Source revision recorded.
 - 2026-12-14 `598884b` — Source revision recorded.

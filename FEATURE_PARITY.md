@@ -15,6 +15,8 @@
 | Local file playback | PARTIAL |
 | Explore, charts, related songs and comments | MISSING |
 | Android release | PARTIAL |
+| Built-in updater (Android) | PARTIAL |
+| Built-in updater (iOS) | BLOCKED |
 | iOS | BLOCKED |
 | Original theme layout parity | PARTIAL |
 
