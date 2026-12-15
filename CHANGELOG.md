@@ -1,5 +1,6 @@
 # Recent changes
 
+- 2026-12-15 `6aaf0df` — Source revision recorded.
 - 2026-12-15 `edbc97d` — Source revision recorded.
 - 2026-12-15 `7d05c65` — Android updater device qualification checklist added (positive path, negative paths, stability run, evidence list).
 - 2026-12-15 `741fab4` — Sonelix 1.1.6+10 test build: iOS startup-check guard, sanitized release-tag filename, non-blocking device-test serial; 81 Flutter tests.
@@ -15,4 +16,3 @@
 - 2026-12-14 `8aa2557` — Source revision recorded.
 - 2026-12-14 `b773a56` — Fix 1.1.1 splash hang: timeout/fail-safe Android audio effect initialization (EQ/loudness).
 - 2026-12-14 `13ab799` — Bump Sonelix mobile version to 1.1.1+4 for signed universal build.
-- 2026-12-14 `4ee7bba` — Add playback speed, sleep-timer fade-out, Android EQ/normalization controls (guarded); 60 Flutter tests passed.
