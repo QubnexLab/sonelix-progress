@@ -1,5 +1,6 @@
 # Recent changes
 
+- 2026-12-15 `ef6500c` — Source revision recorded.
 - 2026-12-15 `6aaf0df` — Source revision recorded.
 - 2026-12-15 `edbc97d` — Docs: record 1.1.6 pre-release provenance (hash, source commit) and blocked physical-device tests.
 - 2026-12-15 `7d05c65` — Android updater device qualification checklist added (positive path, negative paths, stability run, evidence list).
@@ -15,4 +16,3 @@
 - 2026-12-14 `fa1acd5` — Source revision recorded.
 - 2026-12-14 `8aa2557` — Source revision recorded.
 - 2026-12-14 `b773a56` — Fix 1.1.1 splash hang: timeout/fail-safe Android audio effect initialization (EQ/loudness).
-- 2026-12-14 `13ab799` — Bump Sonelix mobile version to 1.1.1+4 for signed universal build.

@@ -1,8 +1,8 @@
 # Development status
 
-Report updated: 2026-12-15T08:09:32+00:00 | Source commit: `6aaf0dfff09db79189009d4bf67a28ddba7bb5ae`
+Report updated: 2026-12-15T08:10:15+00:00 | Source commit: `ef6500ca195d888cfaa194582a2e42f7425d940c`
 
-Modified tracked files (reviewed names): `locales/en-US/settings.ftl`, `mobile/docs/feature-parity.md`, `src/main.rs`, `src/ui/mod.rs`, `src/ui/pages.rs`
+Modified tracked files (reviewed names): `locales/en-US/settings.ftl`, `src/main.rs`, `src/ui/mod.rs`, `src/ui/pages.rs`
 
 Other modified tracked paths (names withheld): 0
 

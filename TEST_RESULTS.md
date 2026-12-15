@@ -6,6 +6,8 @@ Verified baseline: 53 Flutter tests and clean analysis at `554e9b2`; 3 Python au
 
 APK and bundle signers matched Studio Artwork. Prior engine-only ABI check missed unsupported ARMv7 plugin directories. At `5e677f1`, all three ABI guard tests and three audio diagnostic tests passed. Both emulator integration tests passed before cleaning and compiling the release. Subsequent local FLAC import reached PLAYING, but background verification found a release-only missing notification icon crash; this is not a media-controls pass. Seven Python tests cover ABI inventories, compiled notification-resource identity and audio diagnostics. In-place update retained UID, first-install timestamp and byte-identical preferences and engine data file. Android app info and Home showed Sonelix; Home captured in light and dark system modes.
 
+Emulator stability and upgrade smoke (2026-12-15): 1.1.6+10 installed over 1.1.4+8 with adb kept firstInstallTime, queue and Recently played data; playback ran 30m46s (13:06:38-13:37:24 +05:30) under a stable PID with no dev.ytmrs ANR or fatal exception. Media-key events changed playback state. This is not the in-app updater flow; physical-device qualification remains blocked.
+
 Latest observed build-directory outputs (file time UTC; source commit not inferred):
 - analyze.txt: clean at 2026-12-13T06:22:02+00:00
 - app-release.aab: present (45775908 bytes); presence alone does not verify signing at 2026-12-13T06:48:48+00:00
