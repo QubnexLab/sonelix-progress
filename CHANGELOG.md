@@ -1,5 +1,6 @@
 # Recent changes
 
+- 2026-12-15 `95c253b` — Source revision recorded.
 - 2026-12-15 `da6f118` — Source revision recorded.
 - 2026-12-15 `92e58b8` — Source revision recorded.
 - 2026-12-15 `531030d` — Source revision recorded.
@@ -15,4 +16,3 @@
 - 2026-12-14 `7c21362` — Polish mini-player to Now Playing transition (reduced-motion aware); 58 Flutter tests and 7 Python tests passed.
 - 2026-12-14 `6f076f0` — Record partial P0 runtime verification evidence and startup timing instrumentation.
 - 2026-12-14 `ca40648` — Polish Sonelix home header branding and Explore spacing; full Flutter tests/analyze passed.
-- 2026-12-14 `074dda8` — Fix light-mode system bar icon contrast; targeted analyze/test passed.
