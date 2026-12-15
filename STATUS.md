@@ -1,10 +1,10 @@
 # Development status
 
-Report updated: 2026-12-15T05:34:45+00:00 | Source commit: `92e58b8b6deb219d8cf396cca8914cc76cb0043a`
+Report updated: 2026-12-15T05:52:38+00:00 | Source commit: `92e58b8b6deb219d8cf396cca8914cc76cb0043a`
 
 Modified tracked files (reviewed names): `.gitignore`, `locales/en-US/settings.ftl`, `mobile/docs/feature-parity.md`, `src/main.rs`, `src/ui/mod.rs`, `src/ui/pages.rs`
 
-Other modified tracked paths (names withheld): 0
+Other modified tracked paths (names withheld): 6
 
 Active: P1/P3 source polish and startup profiling; P0 runtime partially re-verified on installed replacement APK.
 
