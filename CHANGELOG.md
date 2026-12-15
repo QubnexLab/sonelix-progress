@@ -1,5 +1,6 @@
 # Recent changes
 
+- 2026-12-15 `531030d` — Source revision recorded.
 - 2026-12-15 `150470c` — Source revision recorded.
 - 2026-12-14 `6855857` — Source revision recorded.
 - 2026-12-14 `598884b` — Source revision recorded.
@@ -15,4 +16,3 @@
 - 2026-12-14 `074dda8` — Fix light-mode system bar icon contrast; targeted analyze/test passed.
 - 2026-12-14 `1f76efd` — Source revision recorded.
 - 2026-12-14 `c293fd8` — Notification-resource validation now follows Android's shortened resource paths; replacement APK installed in place.
-- 2026-12-14 `9765431` — Documented the signed upgrade, cold-launch observations and media-notification crash evidence.
