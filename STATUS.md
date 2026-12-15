@@ -1,10 +1,10 @@
 # Development status
 
-Report updated: 2026-12-15T05:12:07+00:00 | Source commit: `150470c3cb5632d84334aa81eed9e51a65f2e6d6`
+Report updated: 2026-12-15T05:12:44+00:00 | Source commit: `150470c3cb5632d84334aa81eed9e51a65f2e6d6`
 
 Modified tracked files (reviewed names): `.gitignore`, `locales/en-US/settings.ftl`, `mobile/app/lib/src/app.dart`, `mobile/docs/feature-parity.md`, `src/main.rs`, `src/ui/mod.rs`, `src/ui/pages.rs`
 
-Other modified tracked paths (names withheld): 4
+Other modified tracked paths (names withheld): 5
 
 Active: P1/P3 source polish and startup profiling; P0 runtime partially re-verified on installed replacement APK.
 
