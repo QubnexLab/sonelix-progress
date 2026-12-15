@@ -1,7 +1,7 @@
 # Recent changes
 
 - 2026-12-15 `6aaf0df` — Source revision recorded.
-- 2026-12-15 `edbc97d` — Source revision recorded.
+- 2026-12-15 `edbc97d` — Docs: record 1.1.6 pre-release provenance (hash, source commit) and blocked physical-device tests.
 - 2026-12-15 `7d05c65` — Android updater device qualification checklist added (positive path, negative paths, stability run, evidence list).
 - 2026-12-15 `741fab4` — Sonelix 1.1.6+10 test build: iOS startup-check guard, sanitized release-tag filename, non-blocking device-test serial; 81 Flutter tests.
 - 2026-12-15 `95c253b` — Source revision recorded.
