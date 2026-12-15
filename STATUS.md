@@ -1,8 +1,8 @@
 # Development status
 
-Report updated: 2026-12-15T03:36:17+00:00 | Source commit: `6855857f89d354fe553fae50dfe8df3e84f321cc`
+Report updated: 2026-12-15T04:10:17+00:00 | Source commit: `6855857f89d354fe553fae50dfe8df3e84f321cc`
 
-Modified tracked files (reviewed names): `.gitignore`, `locales/en-US/settings.ftl`, `mobile/docs/feature-parity.md`, `src/main.rs`, `src/ui/mod.rs`, `src/ui/pages.rs`
+Modified tracked files (reviewed names): `.gitignore`, `locales/en-US/settings.ftl`, `mobile/app/lib/src/features/library/library_screen.dart`, `mobile/docs/feature-parity.md`, `src/main.rs`, `src/ui/mod.rs`, `src/ui/pages.rs`
 
 Other modified tracked paths (names withheld): 0
 
