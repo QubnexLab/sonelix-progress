@@ -1,6 +1,8 @@
 # Known issues
 
 - OPEN: intermittent host output loss while Android reports playback. Cause unresolved.
+- BLOCKED: Android updater device qualification (in-app discover/download/verify/install, cancel, retry, bad checksum, wrong signer, Wi-Fi-only gate, data retention) awaits a USB device and a read-only private-release token. 1.1.5 stable and 1.1.6 pre-release are published and remote hash-verified; no in-place update has run.
+- OPEN: 30-minute playback stability test not executed; no attached device and host RAM is constrained.
 - PARTIALLY VERIFIED on replacement install (`22fed00`/`c293fd8`, 1.1.0+3 a0bfe97c...): local fixture played; no `Invalid notification` crash and no app fatal exception in logcat; background/foreground restore, notification screenshot, pause/play/next/previous dispatch, single session/service confirmed. Prior run verified in-app seek to 960000ms. Lock-screen controls unverified (keyguard disabled); this run's UI seek tap inconclusive due emulator UI instability.
 - FIXED IN SOURCE at `dc2f233`: Explore previously tried to cast the engine response envelope itself to a list.
 - FIXED: release packaging now excludes unsupported ABIs and verifies native inventories/resources before acceptance.
