@@ -1,19 +1,25 @@
-# Verification
+﻿# Verification
 
-Sonelix source milestone: `3ed2f75`. See revision-specific checks below.
+## 2026-12-16 (local, source 126c8e4 / release v1.1.7)
+- `flutter analyze --no-pub`: PASS (clean).
+- `flutter test --no-pub`: PASS (88 tests).
+- Release package (1.1.7+11): PASS. aapt/apksigner verified `dev.ytmrs.ytm_mobile`, versionCode 11, versionName 1.1.7, signer SHA-256 `be1a65b50a4a092a1dab0954c32d43d338414d3da5db29b7d70d82cb84f25a57`, ABIs `arm64-v8a`+`x86_64`.
+- Universal APK SHA-256: `f7c199a11da8ab87484ecf1f2657debf557069a8e4b8574113cad0cef23be9d8`.
+- Secret/PII scan (source tree): PASS (no tracked secrets/PII/internal reports/sonelix-progress token refs; keystore/local properties ignored).
 
-Verified baseline: 53 Flutter tests and clean analysis at `554e9b2`; 3 Python audio diagnostics tests. Earlier desktop regression: 1,001 passed, 45 ignored.
+## 2026-12-15 (emulator, 1.1.6+10 over 1.1.4+8)
+- Upgrade install preserved app data (firstInstallTime/queue/Recently played). PASS.
+- 30m46s playback (PID stable), no app ANR/fatal; media keys toggled state. PASS (smoke, emulator).
+- Not an in-app updater flow. Physical-device updater qualification: BLOCKED (no device).
 
-APK and bundle signers matched Studio Artwork. Prior engine-only ABI check missed unsupported ARMv7 plugin directories. At `5e677f1`, all three ABI guard tests and three audio diagnostic tests passed. Both emulator integration tests passed before cleaning and compiling the release. Subsequent local FLAC import reached PLAYING, but background verification found a release-only missing notification icon crash; this is not a media-controls pass. Seven Python tests cover ABI inventories, compiled notification-resource identity and audio diagnostics. In-place update retained UID, first-install timestamp and byte-identical preferences and engine data file. Android app info and Home showed Sonelix; Home captured in light and dark system modes.
+## Not run / not claimed
+- Physical-device in-app update flow (discover/download/install/cancel/retry/bad checksum/wrong signer/Wi-Fi-only/data retention): NOT RUN.
+- iOS build/signing/TestFlight/runtime: NOT RUN.
+- 30-minute real-device stability and audio-quality qualification: NOT RUN.
 
-Emulator stability and upgrade smoke (2026-12-15): 1.1.6+10 installed over 1.1.4+8 with adb kept firstInstallTime, queue and Recently played data; playback ran 30m46s (13:06:38-13:37:24 +05:30) under a stable PID with no dev.ytmrs ANR or fatal exception. Media-key events changed playback state. This is not the in-app updater flow; physical-device qualification remains blocked.
+## 2026-12-16 (release publication)
+- GitHub pre-release 1.1.7 published in QubnexLab/sonelix-progress with universal/arm64/x86_64 APK, AAB, SHA256SUMS.txt. PASS (published).
+- Anonymous releases API access: PASS (curl).
+- Anonymous asset download redirect: PASS.
+- Stable-channel auto-detection of this pre-release: NO (by design; default channel is stable). Beta-channel detection: expected YES (code path). Real-device confirmation: NOT RUN.
 
-Latest observed build-directory outputs (file time UTC; source commit not inferred):
-- analyze.txt: clean at 2026-12-13T06:22:02+00:00
-- app-release.aab: present (45775908 bytes); presence alone does not verify signing at 2026-12-13T06:48:48+00:00
-- app-release.apk: present (48575224 bytes); presence alone does not verify signing at 2026-12-13T06:37:08+00:00
-- tests.txt: 52 passed at 2026-12-12T20:23:28+00:00
-- analyze: exit 0 at `741fab4` (2026-12-15T07:14:40+00:00; local worktree)
-- audio-tests: exit 0; 6 passed at `3716dba` (2026-12-14T08:22:50+00:00; local worktree)
-- flutter-test: exit 0; 81 passed at `741fab4` (2026-12-15T07:14:40+00:00; local worktree)
-- python-audio-tests: exit 0; 10 passed at `741fab4` (2026-12-15T07:14:40+00:00; local worktree)

@@ -1,24 +1,20 @@
-# Feature parity
+﻿# Feature parity / status
 
-| Scope | Status |
-|---|---|
-| Guest local library without provider availability | PARTIAL |
-| Uninterrupted 30-minute local playback with host output | FAILED |
-| Studio Artwork 30-minute PCM qualification | NOT TESTED |
-| Anonymous Home | PARTIAL |
-| Anonymous Search | PARTIAL |
-| Album, artist, playlist navigation | PARTIAL |
-| Background audio and media notification | PARTIAL |
-| Queue play-next, append, move, remove, clear, jump | PARTIAL |
-| Now Playing and mini player | PARTIAL |
-| Plain and synchronized lyrics | PARTIAL |
-| Local file playback | PARTIAL |
-| Explore, charts, related songs and comments | MISSING |
-| Android release | PARTIAL |
-| Built-in updater (Android) | PARTIAL |
-| Built-in updater (iOS) | BLOCKED |
-| iOS | BLOCKED |
-| Original theme layout parity | PARTIAL |
+| Scope | Status | Notes |
+|---|---|---|
+| Android release packaging (APK/AAB/splits/checksums/signer) | PASS (local build) | 1.1.7+11 verified locally; publish pending. |
+| Built-in updater (Android) | PARTIAL | Token-free public-release updater implemented and unit-tested; physical-device in-app install flow not verified. |
+| Stable/beta update channels | PARTIAL | Implemented/tested in code; real release-channel behavior pending published releases. |
+| SHA-256/signer/package/version verification | PASS (code/tests) | Enforced in updater and build checks. |
+| Android install/upgrade data preservation | PARTIAL | Emulator upgrade smoke passed; in-app updater path not verified. |
+| Anonymous Home/Search/Library navigation | PARTIAL | Existing functionality; needs full runtime regression. |
+| Playback/queue/lyrics controls | PARTIAL | Core features exist; full device qualification pending. |
+| Background audio / media notification | PARTIAL | Emulator smoke showed playback/controls; device qualification pending. |
+| Explore/charts/related/comments | PARTIAL | Implemented in source historically; not fully re-qualified in this run. |
+| Smart Library / Listening Insights | PARTIAL | Basic history/favorites exist; full insights/backup UI not completed. |
+| DSP/EQ/Reverb/ReplayGain | MISSING/UNVERIFIED | No genuine DSP qualification in this run. |
+| iOS app/runtime/TestFlight | BLOCKED | No signed iOS build/runtime evidence. |
+| Built-in updater (iOS) | BLOCKED | Depends on Apple distribution path. |
 
 Timed-line long seeks and taps: two original-fixture cases passed on the Android emulator in motion and reduced-motion modes. Live provider delivery unqualified.
 

@@ -1,21 +1,29 @@
-# Development status
+﻿# Development status
 
-Report updated: 2026-12-15T08:10:15+00:00 | Source commit: `ef6500ca195d888cfaa194582a2e42f7425d940c`
+Report updated: 2026-12-16 | Source (sonelix): `126c8e4` (main)
 
-Modified tracked files (reviewed names): `locales/en-US/settings.ftl`, `src/main.rs`, `src/ui/mod.rs`, `src/ui/pages.rs`
+## Repositories (both public, by owner direction)
+- Source: https://github.com/QubnexLab/sonelix
+- APK distribution / reports: https://github.com/QubnexLab/sonelix-progress
 
-Other modified tracked paths (names withheld): 0
+## Releases
+- Latest stable (published): v1.1.5+9 (`dev.ytmrs.ytm_mobile`, versionCode 9, arm64-v8a+x86_64). SHA-256: `73de62532adca0a380d2927e2c693c0e795493a15b5c21e969e7d389d0064fcc`. Signer SHA-256: `be1a65b50a4a092a1dab0954c32d43d338414d3da5db29b7d70d82cb84f25a57`.
+- Pre-release (published): v1.1.6+10 (versionCode 10, same package/signer/ABIs). SHA-256: `8b8946986097995b02de41de31a904e1bac133e0e1089a80dea4acc193764fab`.
+- Published pre-release: v1.1.7+11 (versionCode 11, same package/signer/ABIs). Universal APK SHA-256: `f7c199a11da8ab87484ecf1f2657debf557069a8e4b8574113cad0cef23be9d8`. Artifacts: universal + arm64-v8a + x86_64 APKs, AAB, SHA256SUMS.txt. Physical-device in-app update not verified. Default stable-channel installs will not select a pre-release; beta-channel installs can detect it.
 
-Active: Sonelix 1.1.6+10 signed test build is published as a private pre-release; 1.1.5+9 remains the latest stable release. The 30-minute playback stability run passed on the x86_64 emulator with no app ANR or fatal exception; the in-app updater flow remains unexecuted because no USB Android device is connected and no read-only private-release token has been entered on a device.
+## What changed in 1.1.7 source
+- Updater is token-free and reads public GitHub Releases from `QubnexLab/sonelix-progress` (no manual token, no stored token). Stable/beta channel selection, startup/manual checks, SHA-256 verification, signer/package/versionCode checks, downgrade prevention.
+- Release/CI docs and workflows prepared for public releases; Android/iOS workflows remain manual-dispatch only.
+- Public README/docs/branding/screenshots/license/attribution/security policy added in source repo.
 
-Stable release v1.1.5: Sonelix 1.1.5+9 (SHA-256 73de62532adca0a380d2927e2c693c0e795493a15b5c21e969e7d389d0064fcc, versionCode 9, package dev.ytmrs.ytm_mobile, arm64-v8a + x86_64, source 531030d30972158ef0f6925e0f7d5fe35c7c95ca). Published to private release v1.1.5 with SHA256SUMS.txt; remote download re-verified at the same hash; GitHub reports it as latest non-prerelease.
+## Verification (evidence)
+- `flutter analyze --no-pub`: clean.
+- `flutter test --no-pub`: 88 passed.
+- APK verification (local): package/version/signer/ABIs confirmed via aapt/apksigner; SHA-256 recorded.
+- Emulator smoke (previous, 1.1.6 over 1.1.4): install upgrade preserved app data; 30m46s playback, no app ANR/fatal; not an in-app updater flow.
 
-Test pre-release v1.1.6: Sonelix 1.1.6+10 (SHA-256 8b8946986097995b02de41de31a904e1bac133e0e1089a80dea4acc193764fab, versionCode 10, package dev.ytmrs.ytm_mobile, arm64-v8a + x86_64, source 741fab4cab735d75e34236763a33dfbea1d59168) published as pre-release v1.1.6 with SHA256SUMS.txt; remote download re-verified at the same hash. Both APKs are signed by certificate SHA-256 be1a65b50a4a092a1dab0954c32d43d338414d3da5db29b7d70d82cb84f25a57, matching the installed app. Build-time checks confirmed package ID, version code, ABI inventory, REQUEST_INSTALL_PACKAGES and the updater FileProvider.
+## Pending / blocked
+- Physical Android device: in-app updater discover/download/install/cancel/retry/bad-checksum/wrong-signer/Wi-Fi gate/data-retention not executed.
+- iOS: no signed IPA/TestFlight/runtime verification on this Windows host; macOS CI/signing not executed.
+- Release not marked stable until physical-device qualification passes.
 
-Emulator evidence: 1.1.6+10 was installed over 1.1.4+8 with adb (versionCode 10, firstInstallTime 2026-12-13 11:43:48 preserved, queue and Recently played restored). Playback ran 30m46s from 13:06:38 to 13:37:24 +05:30 under PID 1979 with no dev.ytmrs ANR or fatal exception; media-key toggles changed state. One System UI ANR appeared at boot under host memory pressure. This is not an in-app updater run, and no physical device is attached.
-
-Source milestones: 531030d updater (startup check at most once per 24 hours, manual check, stable/pre-release channels, Wi-Fi-only gate, streamed download with cancel/retry, mandatory SHA-256 + package ID + newer version code + signer verification, FileProvider installer hand-off, secure optional token). da6f118 manual-only CI with signer guards and separate iOS checksum manifest. 741fab4 1.1.6 test build (iOS startup-check guard, sanitized release-tag filename, non-blocking device-test serial). 7d05c65 device qualification checklist. Flutter 81 / Python 10 passed and analyze is clean at 741fab4.
-
-Pending: physical-device 1.1.5 to 1.1.6 update through the in-app updater, including cancel, retry, invalid checksum, incorrect signer, Wi-Fi-only enforcement and data-retention checks; playlist persistence/replay deep test; Insights charts; full settings backup/restore UI; drag reorder playlists; DSP qualification; iOS macOS/signing/TestFlight handoff. Updater is not claimed fully verified. No public publish.
-
-Pending verified completion: Guest local library without provider availability, Uninterrupted 30-minute local playback with host output, Studio Artwork 30-minute PCM qualification, Anonymous Home, Anonymous Search, Album, artist, playlist navigation, Background audio and media notification, Queue play-next, append, move, remove, clear, jump, Now Playing and mini player, Plain and synchronized lyrics, Local file playback, Explore, charts, related songs and comments, Android release, Built-in updater (Android), Built-in updater (iOS), iOS, Original theme layout parity.
